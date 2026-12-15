@@ -3,4 +3,5 @@ packages:
   - "packages/alerts"
   - "packages/api"
   - "packages/adapters"
-  # Placeholder dirs (matching, scheduler, ops-dashboard) are not workspace members yet.
+  - "packages/matching"
+  # Placeholder dirs (scheduler, ops-dashboard) are not workspace members yet.

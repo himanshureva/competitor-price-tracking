@@ -1,5 +1,5 @@
 /**
- * @competitor-price-tracking/matching
+ * @cpt/matching
  *
  * Matching ladder (§4):
  * 1. GTIN exact

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { describe, it } from "node:test";
+import { describe, it } from "vitest";
 import { matchByFuzzy } from "../src/matchers/fuzzy.js";
 import { matchByGtin } from "../src/matchers/gtin.js";
 import { matchByRules } from "../src/matchers/rules.js";
