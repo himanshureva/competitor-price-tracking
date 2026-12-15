@@ -1,0 +1,39 @@
+{
+  "city_id": "bangalore",
+  "store_code": "IM-BLR-HSR",
+  "listings": [
+    {
+      "sku_id": "im-501",
+      "display_name": "Amul Taaza Homogenised Toned Milk",
+      "brand_name": "Amul",
+      "size_string": "500ml",
+      "variant_label": "Toned",
+      "gtin": "8901262010016",
+      "mrp": 28,
+      "offer_price": 27,
+      "is_available": true,
+      "product_url": "https://example.invalid/instamart/im-501"
+    },
+    {
+      "product_id": "im-502",
+      "name": "Maggi 2-Minute Noodles Masala",
+      "brand": "Nestle India Pvt Ltd",
+      "size_string": "pack of 12",
+      "flavor": "Masala",
+      "barcode": "8901058000012",
+      "mrp": 144,
+      "price": 132,
+      "stock_status": "in_stock"
+    },
+    {
+      "id": "im-503",
+      "display_name": "Fortune Sunflower Oil",
+      "brand_name": "Fortune",
+      "weight": 1,
+      "uom": "L",
+      "mrp": "185",
+      "offer_price": "169",
+      "stock_status": "out_of_stock"
+    }
+  ]
+}
