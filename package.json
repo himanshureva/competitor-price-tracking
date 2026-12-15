@@ -11,6 +11,7 @@
     "db:migrate": "pnpm --filter @cpt/db migrate",
     "db:migrate:test": "pnpm --filter @cpt/db migrate:test",
     "dev:api": "pnpm --filter @cpt/api dev",
+    "dev:ops": "pnpm --filter @cpt/ops-dashboard dev",
     "lint": "pnpm -r run typecheck"
   },
   "engines": {

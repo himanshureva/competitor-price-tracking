@@ -5,4 +5,4 @@ packages:
   - "packages/adapters"
   - "packages/matching"
   - "packages/scheduler"
-  # Placeholder dirs (ops-dashboard) are not workspace members yet.
+  - "apps/ops-dashboard"
