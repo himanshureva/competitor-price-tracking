@@ -1,0 +1,19 @@
+{
+  "name": "competitor-price-tracking",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Track own-catalog SKU prices against quick-commerce competitors (Blinkit, Instamart, …)",
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck",
+    "db:migrate": "pnpm --filter @cpt/db migrate",
+    "db:migrate:test": "pnpm --filter @cpt/db migrate:test",
+    "dev:api": "pnpm --filter @cpt/api dev",
+    "lint": "pnpm -r run typecheck"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
