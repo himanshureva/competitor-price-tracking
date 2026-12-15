@@ -1,0 +1,21 @@
+product_id,sku,gtin,name,brand,size_value,size_unit,pack_count,variant,category_id,category_name,is_active,city_id,warehouse_id,own_price,own_mrp,own_in_stock,own_price_observed_at,updated_at
+prd_10001,AMZ-DARY-001,8901262010047,Amul Taaza Toned Milk,Amul,500,ml,1,toned,dairy-milk,Dairy / Milk,true,blr,,28.0,30.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10002,AMZ-DARY-002,8901262200150,Amul Butter,Amul,100,g,1,salted,dairy-butter,Dairy / Butter,true,blr,,58.0,62.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10003,AMZ-DARY-003,8901030865523,Mother Dairy Classic Curd,Mother Dairy,400,g,1,classic,dairy-curd,Dairy / Curd,true,blr,,36.0,40.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10004,AMZ-BEV-001,8901030860450,Coca-Cola Soft Drink,Coca-Cola,750,ml,1,regular,bev-soft-drink,Beverages / Soft Drinks,true,blr,,40.0,45.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10005,AMZ-BEV-002,8901030871623,Thums Up Soft Drink,Thums Up,750,ml,1,regular,bev-soft-drink,Beverages / Soft Drinks,true,blr,,40.0,45.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10006,AMZ-BEV-003,8901030650189,Real Fruit Power Mixed Fruit Juice,Real,1000,ml,1,mixed fruit,bev-juice,Beverages / Juice,true,blr,,99.0,110.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10007,AMZ-BEV-004,8901491101837,Red Bull Energy Drink,Red Bull,250,ml,1,original,bev-energy,Beverages / Energy,true,blr,,125.0,130.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10008,AMZ-SNK-001,8901491503035,Lay's Classic Salted Potato Chips,Lay's,52,g,1,classic salted,snacks-chips,Snacks / Chips,true,blr,,20.0,20.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10009,AMZ-SNK-002,8901491103015,Kurkure Masala Munch,Kurkure,90,g,1,masala munch,snacks-namkeen,Snacks / Namkeen,true,blr,,20.0,20.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10010,AMZ-SNK-003,8901262200488,Britannia Good Day Butter Cookies,Britannia,200,g,1,butter,snacks-biscuits,Snacks / Biscuits,true,blr,,40.0,45.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10011,AMZ-SNK-004,,Haldiram's Aloo Bhujia,Haldiram's,400,g,1,aloo bhujia,snacks-namkeen,Snacks / Namkeen,true,blr,,95.0,110.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10012,AMZ-STP-001,8901030866124,Tata Salt Iodized,Tata,1000,g,1,iodized,staples-salt,Staples / Salt,true,blr,,28.0,30.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10013,AMZ-STP-002,8901030654019,India Gate Basmati Rice Feast Rozzana,India Gate,5000,g,1,feast rozzana,staples-rice,Staples / Rice,true,blr,,499.0,545.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10014,AMZ-STP-003,8901030872910,Aashirvaad Shudh Chakki Atta,Aashirvaad,5000,g,1,shudh chakki,staples-atta,Staples / Atta,true,blr,,270.0,295.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10015,AMZ-STP-004,8901030651124,Fortune Sunlite Refined Sunflower Oil,Fortune,1000,ml,1,sunflower refined,staples-oil,Staples / Oil,true,blr,,145.0,160.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10016,AMZ-PC-001,8901030753185,Colgate Strong Teeth Toothpaste,Colgate,200,g,1,strong teeth,pc-oral,Personal Care / Oral,true,blr,,98.0,110.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10017,AMZ-PC-002,8901030869019,Dove Cream Beauty Bathing Bar,Dove,100,g,3,cream beauty,pc-bath,Personal Care / Bath,true,blr,,165.0,180.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10018,AMZ-PC-003,,Clinic Plus Strong & Long Shampoo,Clinic Plus,650,ml,1,strong and long,pc-hair,Personal Care / Hair,true,blr,,299.0,340.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10019,AMZ-HH-001,8901030652015,Vim Dishwash Gel Lemon,Vim,500,ml,1,lemon,hh-dishwash,Household / Dishwash,true,blr,,99.0,115.0,true,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z
+prd_10020,AMZ-HH-002,8901030864120,Surf Excel Matic Front Load Detergent,Surf Excel,2000,g,1,matic front load,hh-detergent,Household / Detergent,true,blr,,389.0,425.0,false,2026-03-15T05:50:00Z,2026-03-15T05:55:00Z

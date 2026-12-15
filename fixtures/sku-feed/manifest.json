@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "feed_id": "amzed-sku-blr-2026-03-15T06:00:00Z",
+  "generated_at": "2026-03-15T06:00:00Z",
+  "refresh_cadence": "PT6H",
+  "scope": {
+    "city_id": "blr",
+    "city_name": "Bengaluru",
+    "warehouse_ids": ["blr-koramangala-01", "blr-indiranagar-01"],
+    "price_grain": "city"
+  },
+  "currency": "INR",
+  "product_count": 20,
+  "products_path": "sample-products.json",
+  "csv_path": "sample-products.csv",
+  "notes": "Companion manifest for the sample Bengaluru pilot fixture. GTINs are illustrative placeholders for matching tests—not guaranteed real barcodes."
+}
