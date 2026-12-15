@@ -1,0 +1,54 @@
+{
+  "pilotCityId": "bangalore",
+  "warehouseOrStoreId": null,
+  "defaultTimezone": "Asia/Kolkata",
+  "heartbeatUnchangedObservationHours": 24,
+  "competitors": {
+    "blinkit": {
+      "enabled": true,
+      "priorityCron": "0 */4 * * *",
+      "fullCatalogCron": "0 3 * * *",
+      "maxConcurrent": 2,
+      "tokenBucket": {
+        "capacity": 10,
+        "refillPerSecond": 0.5
+      },
+      "minDelayMs": 250,
+      "jitterMs": { "min": 100, "max": 2000 },
+      "retry": {
+        "maxAttempts": 5,
+        "baseDelayMs": 1000,
+        "maxDelayMs": 60000,
+        "retryOnStatuses": [429, 403]
+      },
+      "circuitBreaker": {
+        "failureThreshold": 5,
+        "cooldownMs": 120000,
+        "successThreshold": 2
+      }
+    },
+    "instamart": {
+      "enabled": true,
+      "priorityCron": "15 */4 * * *",
+      "fullCatalogCron": "30 3 * * *",
+      "maxConcurrent": 2,
+      "tokenBucket": {
+        "capacity": 10,
+        "refillPerSecond": 0.5
+      },
+      "minDelayMs": 250,
+      "jitterMs": { "min": 100, "max": 2000 },
+      "retry": {
+        "maxAttempts": 5,
+        "baseDelayMs": 1000,
+        "maxDelayMs": 60000,
+        "retryOnStatuses": [429, 403]
+      },
+      "circuitBreaker": {
+        "failureThreshold": 5,
+        "cooldownMs": 120000,
+        "successThreshold": 2
+      }
+    }
+  }
+}

@@ -13,7 +13,7 @@ Internal ops platform to compare Amzed Reva quick-commerce catalog prices agains
 | `packages/api` | Storage-backed HTTP APIs (prices, history, gaps, alert rules, manual ingest) |
 | `packages/adapters` | Competitor adapter contracts (sibling workers) |
 | `packages/matching` | Matching pipeline (sibling workers) |
-| `packages/scheduler` | Fetch job scheduling (sibling workers) |
+| `packages/scheduler` | Fetch job scheduling, rate limits, retries, observability (`@cpt/scheduler`) |
 | `apps/ops-dashboard` | Ops UI (sibling workers) |
 
 ## Quick start
