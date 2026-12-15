@@ -28,14 +28,16 @@ function expandField(
   for (const part of field.split(",")) {
     const stepMatch = /^(\*|\d+(?:-\d+)?)\/(\d+)$/.exec(part);
     if (stepMatch) {
-      const [, range, stepStr] = stepMatch;
-      const step = Number(stepStr);
+      const range = stepMatch[1] ?? "*";
+      const step = Number(stepMatch[2]);
       let start = min;
       let end = max;
       if (range !== "*") {
-        const [a, b] = range.split("-").map(Number);
+        const bounds = range.split("-").map(Number);
+        const a = bounds[0] ?? min;
+        const b = bounds[1];
         start = a;
-        end = b == null ? a : b;
+        end = b == null || Number.isNaN(b) ? a : b;
       }
       for (let i = start; i <= end; i += step) values.add(i);
       continue;
@@ -69,7 +71,11 @@ export function parseCron(expr: string): ParsedCron {
   if (parts.length !== 5) {
     throw new Error(`Cron must have 5 fields, got: ${expr}`);
   }
-  const [minute, hour, dayOfMonth, month, dayOfWeek] = parts;
+  const minute = parts[0]!;
+  const hour = parts[1]!;
+  const dayOfMonth = parts[2]!;
+  const month = parts[3]!;
+  const dayOfWeek = parts[4]!;
   return {
     minute: expandField(minute, 0, 59),
     hour: expandField(hour, 0, 23),
