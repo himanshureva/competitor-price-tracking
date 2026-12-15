@@ -1,0 +1,5 @@
+packages:
+  - "packages/db"
+  - "packages/alerts"
+  - "packages/api"
+  # Placeholder dirs (adapters, matching, scheduler, ops-dashboard) are not workspace members yet.

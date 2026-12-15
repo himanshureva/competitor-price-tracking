@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: cpt-postgres
+    environment:
+      POSTGRES_USER: cpt
+      POSTGRES_PASSWORD: cpt
+      POSTGRES_DB: cpt
+    ports:
+      - "5432:5432"
+    volumes:
+      - cpt_pg_data:/var/lib/postgresql/data
+      - ./docker/postgres/init-test-db.sql:/docker-entrypoint-initdb.d/01-init-test-db.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cpt -d cpt"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  cpt_pg_data:
