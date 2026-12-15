@@ -1,0 +1,40 @@
+{
+  "city_id": "bangalore",
+  "store_id": "blr-koramangala-01",
+  "items": [
+    {
+      "product_id": "blk-1001",
+      "name": "Amul Taaza Toned Milk",
+      "brand": "Amul",
+      "pack_size": "500 ml",
+      "variant": "Toned",
+      "gtin": "8901262010016",
+      "mrp": 28,
+      "price": 26,
+      "in_stock": true,
+      "url": "https://example.invalid/blinkit/blk-1001"
+    },
+    {
+      "product_id": "blk-1002",
+      "name": "Britannia Good Day Cashew Cookies",
+      "brand": "Britannia",
+      "pack_size": "6x100g",
+      "gtin": "8901063123456",
+      "mrp": 180,
+      "selling_price": 165,
+      "inventory": 12,
+      "deep_link": "https://example.invalid/blinkit/blk-1002"
+    },
+    {
+      "product_id": "blk-1003",
+      "title": "Tata Salt",
+      "brand": "Tata Consumer Products Ltd",
+      "quantity": 1,
+      "unit": "kg",
+      "barcode": "8901042956183",
+      "mrp": "30",
+      "price": "28",
+      "available": true
+    }
+  ]
+}
