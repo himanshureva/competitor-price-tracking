@@ -74,7 +74,7 @@ export function ProductDetailPage() {
         </div>
         <div className="compare-grid">
           <article className="compare-card ours">
-            <h3>Amzed Reva</h3>
+            <h3>eazly</h3>
             <p className="price-lg">{inr(product.ownPrice)}</p>
             <p className="muted">Own catalog · {product.cityId.toUpperCase()}</p>
           </article>
@@ -153,7 +153,7 @@ export function ProductDetailPage() {
                 <Line
                   type="monotone"
                   dataKey="ownPrice"
-                  name="Amzed"
+                  name="eazly"
                   stroke="#0f6e56"
                   strokeWidth={2.5}
                   dot={false}

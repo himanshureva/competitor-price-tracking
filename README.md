@@ -14,7 +14,7 @@ Internal ops platform to compare Amzed Reva quick-commerce catalog prices agains
 | `packages/adapters` | Competitor adapter contracts (sibling workers) |
 | `packages/matching` | Matching pipeline (sibling workers) |
 | `packages/scheduler` | Fetch job scheduling, rate limits, retries, observability (`@cpt/scheduler`) |
-| `apps/ops-dashboard` | Ops UI (sibling workers) |
+| `apps/ops-dashboard` | eazly ops UI — coverage, gaps, match review, alerts (`@cpt/ops-dashboard`) |
 
 ## Quick start
 
@@ -32,6 +32,9 @@ pnpm db:migrate
 
 # Run API
 pnpm dev:api
+
+# Run ops dashboard (mock API by default)
+pnpm dev:ops
 
 # Tests
 pnpm test

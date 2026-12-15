@@ -471,7 +471,7 @@ export const matchQueueFixture: MatchQueueItem[] = [
     productId: 'p-1620',
     sku: 'AMZ-EGG-003',
     productName: 'Farm Fresh Eggs Pack of 12',
-    productBrand: 'Amzed',
+    productBrand: 'eazly',
     productSize: '12 pcs',
     reason: 'unmatched',
     queuedAt: hoursAgo(12),

@@ -14,7 +14,7 @@ export function Layout() {
         <div className="brand-block">
           <span className="brand-mark" aria-hidden />
           <div>
-            <p className="brand-name">Amzed Reva</p>
+            <p className="brand-name">eazly</p>
             <p className="brand-sub">Competitor price ops · Bengaluru pilot</p>
           </div>
         </div>

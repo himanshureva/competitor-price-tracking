@@ -1,11 +1,4 @@
-<<<<<<< HEAD
-# Ops dashboard (placeholder)
-
-Coverage, price gaps, match review, and alert UI.
-
-Owned by sibling workers (`ops-dashboard`).
-=======
-# Amzed Reva · Ops Dashboard
+# eazly · Ops Dashboard
 
 Internal ops UI for competitor price tracking (Blinkit / Instamart pilot).
 
@@ -19,10 +12,20 @@ Internal ops UI for competitor price tracking (Blinkit / Instamart pilot).
 
 ## Run
 
+From the monorepo root (preferred):
+
+```bash
+pnpm install
+pnpm --filter @cpt/ops-dashboard dev
+# or: pnpm dev:ops
+```
+
+Or from this package:
+
 ```bash
 cd apps/ops-dashboard
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 Default mode uses an in-memory **mock API** (fixtures). No backend required.
@@ -36,17 +39,17 @@ Default mode uses an in-memory **mock API** (fixtures). No backend required.
 Switch to HTTP when the serve layer is ready:
 
 ```bash
-VITE_API_MODE=http VITE_API_BASE_URL=http://localhost:8080/v1 npm run dev
+VITE_API_MODE=http VITE_API_BASE_URL=http://localhost:8080/v1 pnpm dev
 ```
 
 Endpoints mirror plan §8 (`/products/{id}/prices`, `/gaps`, `/matches/queue`, etc.).
 
 ## Scripts
 
-| Command        | Purpose              |
-|----------------|----------------------|
-| `npm run dev`  | Vite dev server      |
-| `npm run build`| Typecheck + production build |
-| `npm run preview` | Preview production build |
-| `npm run lint` | oxlint                |
->>>>>>> d0fa6b0 (Add ops dashboard for coverage, gaps, matches, and alerts)
+| Command           | Purpose                         |
+|-------------------|---------------------------------|
+| `pnpm dev`        | Vite dev server                 |
+| `pnpm build`      | Typecheck + production build    |
+| `pnpm typecheck`  | Typecheck only                  |
+| `pnpm preview`    | Preview production build        |
+| `pnpm lint`       | oxlint                          |
